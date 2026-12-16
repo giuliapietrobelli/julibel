@@ -1,6 +1,39 @@
 import type { Config } from "tailwindcss"
 import screens from "./tailwind.screens";
 
+// Scales every text-* size (and its line height) proportionally.
+// 1 = Tailwind defaults; 1.0625 = 16px body text becomes 17px.
+const FONT_SCALE = 1.0625
+
+// Tailwind's default type scale: [font-size rem, line-height rem | unitless]
+const baseFontSizes: Record<string, [number, number | string]> = {
+  xs: [0.75, 1],
+  sm: [0.875, 1.25],
+  base: [1, 1.5],
+  lg: [1.125, 1.75],
+  xl: [1.25, 1.75],
+  '2xl': [1.5, 2],
+  '3xl': [1.875, 2.25],
+  '4xl': [2.25, 2.5],
+  '5xl': [3, '1'],
+  '6xl': [3.75, '1'],
+  '7xl': [4.5, '1'],
+  '8xl': [6, '1'],
+  '9xl': [8, '1'],
+}
+
+const round = (n: number) => Math.round(n * 1000) / 1000
+
+const fontSize = Object.fromEntries(
+  Object.entries(baseFontSizes).map(([key, [size, lineHeight]]) => [
+    key,
+    [
+      `${round(size * FONT_SCALE)}rem`,
+      { lineHeight: typeof lineHeight === 'number' ? `${round(lineHeight * FONT_SCALE)}rem` : lineHeight },
+    ],
+  ]),
+) as Record<string, [string, { lineHeight: string }]>
+
 const config = {
   darkMode: ["class"],
   content: [
@@ -19,9 +52,10 @@ const config = {
         "2xl": "1400px",
       },
     },
+    fontSize,
     extend: {
       fontFamily: {
-        sans: ['var(--font-poppins)', 'sans-serif'],
+        sans: ['var(--font-sans)', 'sans-serif'],
         serif: ['var(--font-serif)', 'serif'],
       },
       colors: {

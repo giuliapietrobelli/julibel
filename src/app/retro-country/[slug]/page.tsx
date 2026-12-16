@@ -55,26 +55,26 @@ export default function DesignPage() {
 
         <div className="absolute inset-0 bg-black/40" />
 
-        <Link href="/retro-country" className="absolute z-20 left-8 top-36 md:top-44 lg:top-28 text-sm font-extralight text-white/80 hover:text-white transition-colors">
+        <Link href="/retro-country" className="absolute z-20 left-8 top-36 md:top-44 lg:top-28 text-sm font-light text-white/80 hover:text-white transition-colors">
           ← Collections
         </Link>
 
         <div className="animate-fade-up relative z-10 flex flex-col items-center gap-8 text-white text-center px-8 max-w-2xl py-16 md:py-20">
           <h1 className="font-medium text-3xl md:text-4xl leading-tight">{design.title}</h1>
-          <p className="font-extralight text-base leading-loose opacity-90">
+          <p className="font-light text-base leading-loose opacity-90">
             Part of the Retro Country collection — prairie florals, vintage gingham and botanical prints in muted denim blue, mustard and natural beige.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link
               href="https://www.spoonflower.com/collections/1453699-retro-country-by-julibel_studio"
               target="_blank"
-              className="px-8 py-3 bg-white text-zinc-900 text-sm font-extralight hover:bg-transparent hover:text-white border border-white transition-colors duration-300"
+              className="px-8 py-3 bg-white text-zinc-900 text-sm font-light hover:bg-transparent hover:text-white border border-white transition-colors duration-300"
             >
               Shop on Spoonflower
             </Link>
             <Link
               href="/contact"
-              className="px-8 py-3 border border-white text-white text-sm font-extralight hover:bg-white hover:text-zinc-900 transition-colors duration-300"
+              className="px-8 py-3 border border-white text-white text-sm font-light hover:bg-white hover:text-zinc-900 transition-colors duration-300"
             >
               Enquire about Licensing
             </Link>

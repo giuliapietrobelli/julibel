@@ -30,6 +30,6 @@ This is a **Next.js 14 App Router** portfolio site for Giulia Pietrobelli (digit
 
 **UI primitives** live in `src/components/ui/` (shadcn/ui: Button, Carousel, Dialog, ScrollArea). Utility function `cn()` is in `src/lib/utils.ts`.
 
-**Styling:** Tailwind with custom breakpoints defined in `tailwind.screens.ts` (imported into `tailwind.config.ts`). Poppins is the only font (loaded via `next/font/google`).
+**Styling:** Tailwind with custom breakpoints defined in `tailwind.screens.ts` (imported into `tailwind.config.ts`). Fonts are Montserrat (sans, `font-sans`) and Alice (serif, `font-serif`), loaded via `next/font/google` in `src/app/layout.tsx`.
 
 **New project pages** follow the pattern: create `src/app/<slug>/page.tsx`, add co-located images, and add a `GalleryImage` entry to `src/app/page.tsx` (the homepage grid).

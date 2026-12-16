@@ -80,6 +80,8 @@
   }
   body {
     @apply bg-background text-foreground;
+    /* Follows FONT_SCALE in tailwind.config.ts for text without a text-* class */
+    font-size: theme('fontSize.base.0');
   }
   img {
     pointer-events: none;

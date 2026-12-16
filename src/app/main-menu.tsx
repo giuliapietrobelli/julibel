@@ -46,8 +46,8 @@ export default function MainMenu({ onClose, mobile = false }: { onClose?: () => 
   }, [])
 
   const navClasses = mobile
-    ? 'flex flex-col items-center gap-8 text-3xl font-extralight tracking-wide'
-    : 'flex items-center gap-8 text-[11px] font-light tracking-[0.15em] uppercase'
+    ? 'flex flex-col items-center gap-8 text-3xl font-light tracking-wide'
+    : 'flex items-center gap-8 text-[11.5px] font-light tracking-[0.15em] uppercase'
 
   const linkBase = 'transition-opacity duration-200 hover:opacity-50'
   const activeClass = 'underline underline-offset-8 decoration-1'

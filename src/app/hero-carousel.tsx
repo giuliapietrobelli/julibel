@@ -109,7 +109,7 @@ export default function HeroCarousel() {
                 <div className="flex-1 flex items-center">
                   <div>
                     <p
-                      className="font-serif text-xl md:text-2xl min-[855px]:text-3xl xl:text-[2.125rem]"
+                      className="font-serif text-xl md:text-2xl min-[855px]:text-3xl xl:text-[2.25rem]"
                       style={{ color: '#4A4644', lineHeight: 1.2, letterSpacing: '0.02em' }}
                     >
                       Surface pattern collections inspired by vintage charm, nature and storytelling

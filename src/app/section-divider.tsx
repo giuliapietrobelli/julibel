@@ -10,7 +10,7 @@ export default function SectionDivider({ shopUrl }: { shopUrl?: string }) {
           <Link
             href={shopUrl}
             target="_blank"
-            className="text-[9px] tracking-[0.3em] uppercase font-light text-[#5C5450] hover:text-[#4A4644] transition-colors duration-300"
+            className="text-[9.5px] tracking-[0.3em] uppercase font-light text-[#5C5450] hover:text-[#4A4644] transition-colors duration-300"
           >
             Shop on Spoonflower
           </Link>
