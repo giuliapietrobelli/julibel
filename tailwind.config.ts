@@ -22,7 +22,7 @@ const config = {
     extend: {
       fontFamily: {
         sans: ['var(--font-poppins)', 'sans-serif'],
-        serif: ['var(--font-dm-serif)', 'serif'],
+        serif: ['var(--font-serif)', 'serif'],
       },
       colors: {
         ivory: '#F5F1EB',

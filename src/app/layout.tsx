@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
-import { DM_Serif_Display, Poppins } from 'next/font/google'
+import { Alice, Poppins } from 'next/font/google'
 import './globals.css'
 import Link from 'next/link'
 import Script from 'next/script'
@@ -11,10 +11,10 @@ import { HIDE_COOKIE_BANNER_GLOBALLY } from '../lib/siteFlags'
 import CookieSettingsLink from './cookie-settings-link'
 import GtmLoader from './gtm-loader'
 
-const dmSerif = DM_Serif_Display({
+const serif = Alice({
   subsets: ['latin'],
   weight: '400',
-  variable: '--font-dm-serif',
+  variable: '--font-serif',
 })
 
 const poppins = Poppins({ subsets: ['latin'], weight: ['200', '300', '400', '500'], variable: '--font-poppins' })
@@ -88,7 +88,7 @@ export default function RootLayout({
         )}
       </head>
 
-      <body className={`${dmSerif.variable} ${poppins.variable} font-sans m-0`}>
+      <body className={`${serif.variable} ${poppins.variable} font-sans m-0`}>
         <Suspense fallback={null}>
           <GtmLoader isEU={isEU} />
         </Suspense>
