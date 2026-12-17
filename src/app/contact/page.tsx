@@ -40,7 +40,7 @@ export default function Contact() {
   if (submitted) {
     return (
       <div className="animate-fade-up container flex flex-col items-center gap-4 py-52">
-        <h1 className="text-2xl font-light text-zinc-800">Thank you!</h1>
+        <h1 className="text-2xl font-light text-charcoal">Thank you!</h1>
         <p className="text-zinc-400 font-light text-sm">Your message has been sent. I&apos;ll be in touch soon.</p>
         <Link href="/" className="mt-4 text-xs font-light text-zinc-400 hover:text-charcoal underline underline-offset-4 transition-colors duration-200">
           Back to home

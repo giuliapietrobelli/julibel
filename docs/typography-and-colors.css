@@ -1,0 +1,223 @@
+/*
+ * Julibel Studio — typography & colour reference
+ * ------------------------------------------------
+ * Documentation only: this file is NOT imported by the site.
+ * The live styles come from Tailwind classes, configured in:
+ *   - tailwind.config.ts   (colours, FONT_SCALE type scale)
+ *   - src/app/globals.css  (base heading styles, body size)
+ *   - src/app/layout.tsx   (font loading via next/font/google)
+ *
+ * Sizes below are the computed values with FONT_SCALE = 1.0625
+ * (px in comments assume a 16px root).
+ * Breakpoints: sm 640px · md 768px · lg 1024px · xl 1280px · 2xl 1536px
+ */
+
+/* ═════════════════════════ COLOURS ═════════════════════════ */
+
+:root {
+  /* Text */
+  --color-text:        #1D1D1B; /* charcoal — headings, main text, filled buttons, footer bg */
+  --color-text-muted:  #525252; /* warm-gray — secondary text, labels, eyebrows */
+  --color-placeholder: #858583; /* form placeholders */
+
+  /* Backgrounds */
+  --color-bg:          #FFFFFF; /* page background */
+  --color-card:        #FFFFFF; /* card-custom — contact form card */
+  --color-panel:       #F7F7F2; /* ivory — hero panels, carousel bar, hover overlays */
+  --color-band:        #F5F4F0; /* sand — CTA bands, light text on dark, input borders */
+
+  /* Interaction */
+  --color-hover-dark:  #2F2F2F; /* woodland — hover on dark buttons */
+
+  /* Accents & UI greys */
+  --color-accent:      #7E8566; /* sage (olive) — small accents, e.g. About bullet dots */
+  --color-dot:         #BDBDB8; /* inactive carousel dots */
+  --color-line:        #D6D6D1; /* carousel arrow button borders */
+
+  /* Semi-transparent panel over images (collection & carousel heroes) */
+  --color-panel-overlay: rgba(247, 247, 242, 0.88); /* 0.82 on the desktop carousel */
+}
+
+/* Tailwind class names for the same colours:
+ *   text-charcoal / bg-charcoal ........ #1D1D1B
+ *   text-warm-gray ..................... #525252
+ *   bg-ivory / text-ivory .............. #F7F7F2
+ *   bg-sand / text-sand ................ #F5F4F0
+ *   bg-card-custom ..................... #FFFFFF
+ *   hover:bg-woodland .................. #2F2F2F
+ *   bg-sage ............................ #7E8566
+ */
+
+
+/* ═════════════════════════ FONTS ═════════════════════════ */
+
+:root {
+  --font-serif: 'Alice', serif;           /* weight 400 only */
+  --font-sans:  'Montserrat', sans-serif; /* weights 300, 400, 500 loaded */
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1.063rem;   /* 17px */
+  color: var(--color-text);
+}
+
+/* Base heading styles (globals.css) */
+h1, h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+
+/* ═════════════════════════ TYPE HIERARCHY ═════════════════════════ */
+
+/* 1. Display — collection page title (parallax-hero.tsx) — Alice 400 */
+.collection-title {
+  font-size: 1.992rem;   /* 31.9px */
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  color: var(--color-text);
+}
+@media (min-width: 768px)  { .collection-title { font-size: 2.391rem; } } /* 38.25px */
+@media (min-width: 1024px) { .collection-title { font-size: 3.188rem; } } /* 51px */
+
+/* 2. Hero carousel headline (hero-carousel.tsx) — Alice 400 */
+.hero-headline {
+  font-family: var(--font-serif);
+  font-size: 1.328rem;   /* 21.25px */
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--color-text);
+}
+@media (min-width: 768px)  { .hero-headline { font-size: 1.594rem; } } /* 25.5px */
+@media (min-width: 855px)  { .hero-headline { font-size: 1.992rem; } } /* 31.9px */
+@media (min-width: 1280px) { .hero-headline { font-size: 2.25rem;  } } /* 36px */
+
+.hero-subline {          /* "for fabric, wallpaper and home decor." */
+  color: var(--color-text-muted);
+  letter-spacing: 0.01em;
+}
+
+/* 3. Design page title (<collection>/[slug]/page.tsx) — Alice 400 */
+.design-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.992rem;   /* 31.9px */
+  line-height: 1.25;
+}
+@media (min-width: 768px) { .design-title { font-size: 2.391rem; } } /* 38.25px */
+
+/* 4. Section heading — "Let's work together" CTAs — Alice 400 */
+.section-heading {
+  font-family: var(--font-serif);
+  font-size: 1.594rem;   /* 25.5px */
+  line-height: 2.125rem;
+  color: var(--color-text);
+}
+@media (min-width: 768px) {
+  .section-heading { font-size: 1.992rem; line-height: 2.391rem; } /* 31.9px */
+}
+
+/* 5. Page headings — legal pages & contact "Thank you!" — Alice 400 */
+.page-heading {
+  font-family: var(--font-serif);
+  font-size: 1.992rem;   /* 31.9px — Privacy & Cookie Policy */
+  color: var(--color-text);
+}
+.contact-thanks {
+  font-family: var(--font-serif);
+  font-size: 1.594rem;   /* 25.5px */
+  color: var(--color-text);
+}
+
+/* 6. Subheading (About page h3) — Montserrat 300 */
+.subheading {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 1.328rem;   /* 21.25px */
+  color: var(--color-text);
+}
+@media (min-width: 768px) { .subheading { font-size: 1.594rem; } } /* 25.5px */
+
+/* 7. Body text — Montserrat 300 */
+.body-text {             /* About, design pages */
+  font-weight: 300;
+  font-size: 1.063rem;   /* 17px */
+  line-height: 1.75rem;
+  color: var(--color-text-muted);
+}
+.body-text--loose {      /* CTA intro paragraphs */
+  font-weight: 300;
+  font-size: 0.93rem;    /* 14.9px */
+  line-height: 2;
+  color: var(--color-text-muted);
+  max-width: 24rem;
+}
+.collection-intro {      /* description in collection hero */
+  font-weight: 300;
+  font-size: 0.93rem;    /* 14.9px */
+  line-height: 1.625;
+  letter-spacing: 0.01em;
+  color: var(--color-text);
+}
+@media (min-width: 768px) {
+  .collection-intro { letter-spacing: normal; color: var(--color-text-muted); }
+}
+
+/* 8. Labels & small caps — Montserrat 300 */
+.label {                 /* section labels, legal page h2, pagination */
+  font-weight: 300;
+  font-size: 0.797rem;   /* 12.75px */
+  line-height: 1.063rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.eyebrow {               /* "ALL COLLECTIONS", "SHOP ON SPOONFLOWER" */
+  font-weight: 300;
+  font-size: 9.5px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* 9. Navigation — Montserrat 300 */
+.main-nav {              /* desktop menu */
+  font-weight: 300;
+  font-size: 11.5px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+/* 10. Buttons — Montserrat 300 */
+.button {                /* collection CTAs, "show more" */
+  font-weight: 300;
+  font-size: 0.797rem;   /* 12.75px */
+  letter-spacing: 0.05em;
+  padding: 0.75rem 2rem;
+}
+.button--outline { border: 1px solid var(--color-text); color: var(--color-text); }
+.button--outline:hover { background: var(--color-text); color: #FFFFFF; }
+.button--filled  { background: var(--color-text); border: 1px solid var(--color-text); color: #FFFFFF; }
+.button--filled:hover { background: var(--color-hover-dark); }
+
+.button--cta {           /* "Let's work together" button */
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.75rem 2.5rem;
+  background: var(--color-text);
+  color: var(--color-panel);
+}
+.button--cta:hover { background: var(--color-hover-dark); }
+
+/* 11. Footer — Montserrat 300 on charcoal */
+.footer-text  { font-weight: 300; font-size: 0.797rem; letter-spacing: 0.025em; color: rgba(245, 244, 240, 0.8); }
+.footer-legal { font-weight: 300; font-size: 9.5px; letter-spacing: 0.1em; text-transform: lowercase; color: rgba(245, 244, 240, 0.4); }
