@@ -70,7 +70,7 @@ export default function Header() {
       {menuOpen && (
         <div className="lg:hidden flex flex-col items-center justify-center gap-12 h-[calc(100vh-6rem)]">
           <MainMenu onClose={closeMenu} mobile />
-          <SocialIcons />
+          <SocialIcons onNavigate={closeMenu} />
         </div>
       )}
       </div>

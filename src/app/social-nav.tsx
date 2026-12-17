@@ -26,7 +26,7 @@ function EmailIcon() {
   )
 }
 
-export default function SocialIcons({ className }: { className?: string }) {
+export default function SocialIcons({ className, onNavigate }: { className?: string; onNavigate?: () => void }) {
   return (
     <div className={`flex items-center gap-5 ${className ?? ''}`}>
       <Link href="https://www.instagram.com/julibel_studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
@@ -37,7 +37,7 @@ export default function SocialIcons({ className }: { className?: string }) {
         className="text-charcoal/40 hover:text-charcoal transition-colors duration-300">
         <PinterestIcon />
       </Link>
-      <Link href="mailto:giuliapietrobelli@gmail.com" aria-label="Email"
+      <Link href="/contact" aria-label="Contact" onClick={onNavigate}
         className="text-charcoal/40 hover:text-charcoal transition-colors duration-300">
         <EmailIcon />
       </Link>
