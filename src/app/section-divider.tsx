@@ -1,12 +1,10 @@
 import Link from 'next/link'
-import { SectionSeparator } from './ornaments'
 
 export default function SectionDivider({ shopUrl }: { shopUrl?: string }) {
   return (
     <div className="container px-8 md:px-12 py-8">
-      <SectionSeparator color="#C0B5AC" />
       {shopUrl && (
-        <p className="text-center mt-5">
+        <p className="text-center">
           <Link
             href={shopUrl}
             target="_blank"

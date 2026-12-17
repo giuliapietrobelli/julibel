@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react';
 import Image from 'next/image'
 import Link from 'next/link'
 import HeroCarousel from './hero-carousel'
-import { SectionSeparator } from './ornaments'
 import ContactCta from './contact-cta'
 
 const galleryItems = [
@@ -31,7 +30,6 @@ export default function Home() {
         <HeroCarousel />
 
         <div id="collections" className="px-8 md:px-16 pt-0 md:pt-10 pb-4">
-          <div className="hidden md:block"><SectionSeparator /></div>
           <p className="text-[9.5px] tracking-[0.3em] uppercase font-light text-center md:mt-6 mb-1" style={{ color: '#525252' }}>
             All Collections
           </p>

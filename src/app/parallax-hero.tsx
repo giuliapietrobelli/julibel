@@ -3,7 +3,6 @@
 import { useEffect, useRef, ReactNode } from 'react'
 import { StaticImageData } from 'next/image'
 import Link from 'next/link'
-import { DividerOrnament } from './ornaments'
 
 type Props = {
   title: string
