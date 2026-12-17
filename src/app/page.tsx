@@ -29,7 +29,7 @@ export default function Home() {
 
         <HeroCarousel />
 
-        <div id="collections" className="px-8 md:px-16 pt-0 md:pt-10 pb-4">
+        <div id="collections" className="px-8 md:px-16 pt-10 pb-4">
           <p className="text-[9.5px] tracking-[0.3em] uppercase font-light text-center md:mt-6 mb-1" style={{ color: '#525252' }}>
             All Collections
           </p>
