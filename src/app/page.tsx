@@ -36,7 +36,7 @@ export default function Home() {
         </div>
 
         <div className="w-full px-8 md:px-16 pt-4 pb-11">
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-10 md:gap-x-8 md:gap-y-14">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-12 md:gap-x-8 md:gap-y-14 lg:gap-y-16">
             {galleryItems.map((item, index) => (
               <Link
                 key={item.href}
@@ -61,11 +61,11 @@ export default function Home() {
                   </div>
 
                   {/* Caption: always-visible cue that the card is a link */}
-                  <div className="pt-3 md:pt-4">
-                    <span className="block font-serif text-base md:text-lg lg:text-xl leading-snug text-charcoal" style={{ letterSpacing: '0.02em' }}>
+                  <div className="pt-3.5 md:pt-4">
+                    <span className="block font-serif text-[19px] md:text-[20px] lg:text-[21px] leading-tight text-charcoal" style={{ letterSpacing: '0.02em' }}>
                       {item.title}
                     </span>
-                    <span className="mt-1.5 md:mt-2 block text-[10px] md:text-[11px] font-light uppercase tracking-[0.25em] text-warm-gray transition-colors duration-300 [@media(hover:hover)]:group-hover:text-charcoal">
+                    <span className="mt-1.5 md:mt-2 block text-[10.5px] md:text-[11px] font-light uppercase tracking-[0.14em] text-charcoal/70 transition-colors duration-300 [@media(hover:hover)]:group-hover:text-charcoal">
                       View collection{' '}
                       <span aria-hidden="true" className="inline-block transition-transform duration-300 ease-out [@media(hover:hover)]:group-hover:translate-x-1">→</span>
                     </span>
