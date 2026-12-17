@@ -59,17 +59,17 @@ export default function HeroCarousel() {
           <div className="pointer-events-auto w-[70%] max-w-xs md:w-[50%] md:max-w-md">
             <div
               className="flex flex-col p-8 md:p-12"
-              style={{ backgroundColor: 'rgba(245, 241, 235, 0.88)' }}
+              style={{ backgroundColor: 'rgba(247, 247, 242, 0.88)' }}
             >
               <p
                 className="font-serif text-xl md:text-3xl"
-                style={{ color: '#4A4644', lineHeight: 1.2, letterSpacing: '0.02em' }}
+                style={{ color: '#1D1D1B', lineHeight: 1.2, letterSpacing: '0.02em' }}
               >
                 Surface pattern collections inspired by vintage charm, nature and storytelling
               </p>
               <p
                 className="mt-2 text-sm md:text-lg font-light leading-relaxed"
-                style={{ color: '#5C5450', letterSpacing: '0.01em' }}
+                style={{ color: '#525252', letterSpacing: '0.01em' }}
               >
                 for fabric, wallpaper and home decor.
               </p>
@@ -104,19 +104,19 @@ export default function HeroCarousel() {
               {/* Semi-transparent box fills available space, text centered vertically / nav bottom */}
               <div
                 className="h-full flex flex-col p-10 md:p-12 lg:p-10 xl:p-16"
-                style={{ backgroundColor: 'rgba(245, 241, 235, 0.82)' }}
+                style={{ backgroundColor: 'rgba(247, 247, 242, 0.82)' }}
               >
                 <div className="flex-1 flex items-center">
                   <div>
                     <p
                       className="font-serif text-xl md:text-2xl min-[855px]:text-3xl xl:text-[2.25rem]"
-                      style={{ color: '#4A4644', lineHeight: 1.2, letterSpacing: '0.02em' }}
+                      style={{ color: '#1D1D1B', lineHeight: 1.2, letterSpacing: '0.02em' }}
                     >
                       Surface pattern collections inspired by vintage charm, nature and storytelling
                     </p>
                     <p
                       className="mt-2 lg:mt-3 text-base lg:text-lg xl:text-xl font-light leading-relaxed"
-                      style={{ color: '#5C5450', letterSpacing: '0.01em' }}
+                      style={{ color: '#525252', letterSpacing: '0.01em' }}
                     >
                       for fabric, wallpaper and home decor.
                     </p>
@@ -136,7 +136,7 @@ export default function HeroCarousel() {
                             ? 'w-8 h-[2px] bg-charcoal'
                             : 'w-2 h-2 hover:bg-warm-gray'
                         }`}
-                        style={i !== current ? { backgroundColor: '#C5BFB9' } : undefined}
+                        style={i !== current ? { backgroundColor: '#BDBDB8' } : undefined}
                       />
                     ))}
                   </div>
@@ -145,7 +145,7 @@ export default function HeroCarousel() {
                       onClick={prev}
                       aria-label="Previous slide"
                       className="w-10 h-10 flex items-center justify-center border text-warm-gray hover:text-charcoal hover:border-charcoal transition-colors duration-300"
-                      style={{ borderColor: '#D9D3CB' }}
+                      style={{ borderColor: '#D6D6D1' }}
                     >
                       <svg width="12" height="12" viewBox="0 0 10 10" fill="none" aria-hidden="true">
                         <path d="M6.5 2L3 5L6.5 8" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
@@ -155,7 +155,7 @@ export default function HeroCarousel() {
                       onClick={next}
                       aria-label="Next slide"
                       className="w-10 h-10 flex items-center justify-center border text-warm-gray hover:text-charcoal hover:border-charcoal transition-colors duration-300"
-                      style={{ borderColor: '#D9D3CB' }}
+                      style={{ borderColor: '#D6D6D1' }}
                     >
                       <svg width="12" height="12" viewBox="0 0 10 10" fill="none" aria-hidden="true">
                         <path d="M3.5 2L7 5L3.5 8" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
@@ -200,7 +200,7 @@ export default function HeroCarousel() {
       {/* ── MOBILE + TABLET NAV BAR ── */}
       <div
         className="lg:hidden flex items-center justify-between px-6 py-5"
-        style={{ background: '#F5F1EB' }}
+        style={{ background: '#F7F7F2' }}
       >
         <div className="flex items-center gap-4">
           {slides.map((_, i) => (
@@ -213,7 +213,7 @@ export default function HeroCarousel() {
                   ? 'w-8 h-[2px] bg-charcoal'
                   : 'w-2 h-2 hover:bg-warm-gray'
               }`}
-              style={i !== current ? { backgroundColor: '#C5BFB9' } : undefined}
+              style={i !== current ? { backgroundColor: '#BDBDB8' } : undefined}
             />
           ))}
         </div>
@@ -222,7 +222,7 @@ export default function HeroCarousel() {
             onClick={prev}
             aria-label="Previous slide"
             className="w-9 h-9 flex items-center justify-center border text-warm-gray hover:text-charcoal hover:border-charcoal transition-colors duration-300"
-            style={{ borderColor: '#D9D3CB' }}
+            style={{ borderColor: '#D6D6D1' }}
           >
             <svg width="11" height="11" viewBox="0 0 10 10" fill="none" aria-hidden="true">
               <path d="M6.5 2L3 5L6.5 8" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
@@ -232,7 +232,7 @@ export default function HeroCarousel() {
             onClick={next}
             aria-label="Next slide"
             className="w-9 h-9 flex items-center justify-center border text-warm-gray hover:text-charcoal hover:border-charcoal transition-colors duration-300"
-            style={{ borderColor: '#D9D3CB' }}
+            style={{ borderColor: '#D6D6D1' }}
           >
             <svg width="11" height="11" viewBox="0 0 10 10" fill="none" aria-hidden="true">
               <path d="M3.5 2L7 5L3.5 8" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />

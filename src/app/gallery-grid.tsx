@@ -59,7 +59,7 @@ export default function GalleryGrid({ items, initialCount }: { items: GalleryIte
       <div className="flex justify-center mt-10">
         <button
           onClick={() => setExpanded(true)}
-          className="px-8 py-3 border border-[#4A4644] text-[#4A4644] text-xs font-light tracking-wider hover:bg-[#4A4644] hover:text-white transition-colors duration-300"
+          className="px-8 py-3 border border-[#1D1D1B] text-[#1D1D1B] text-xs font-light tracking-wider hover:bg-[#1D1D1B] hover:text-white transition-colors duration-300"
         >
           Load More
         </button>

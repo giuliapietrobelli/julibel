@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { TinyBotanical } from '../ornaments'
 
-const inputClass = "border border-[#ECE5DC] px-3 py-2.5 text-sm font-light text-[#4A4644] placeholder:text-[#7A726D] focus:outline-none focus:border-[#7E93A3] bg-card-custom transition-colors duration-200 w-full"
+const inputClass = "border border-[#F5F4F0] px-3 py-2.5 text-sm font-light text-[#1D1D1B] placeholder:text-[#858583] focus:outline-none focus:border-[#7E93A3] bg-card-custom transition-colors duration-200 w-full"
 const labelClass = "text-xs font-light text-zinc-400 tracking-widest uppercase"
 
 export default function Contact() {
@@ -55,7 +55,7 @@ export default function Contact() {
       <div className="max-w-2xl mx-auto px-8 py-16 md:py-24 flex flex-col gap-12">
 
         <div className="flex flex-col items-center gap-4 text-center">
-          <TinyBotanical color="rgba(122, 114, 109, 0.45)" />
+          <TinyBotanical color="rgba(82, 82, 82, 0.45)" />
           <p className="text-base font-light text-charcoal leading-relaxed tracking-[0.01em] md:tracking-normal">Have a project, collaboration or licensing opportunity in mind?</p>
           <p className="text-base font-light text-charcoal leading-relaxed tracking-[0.01em] md:tracking-normal">Let&apos;s create something beautiful together!</p>
         </div>

@@ -53,7 +53,7 @@ export default function MainMenu({ onClose, mobile = false }: { onClose?: () => 
   const activeClass = 'underline underline-offset-8 decoration-1'
 
   return (
-    <ul className={navClasses} style={{ color: '#4A4644' }}>
+    <ul className={navClasses} style={{ color: '#1D1D1B' }}>
       <li>
         <Link
           href="/#collections"

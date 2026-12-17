@@ -1,6 +1,6 @@
 type OrnamentProps = { color?: string }
 
-export function DividerOrnament({ color = '#A8B2A1' }: OrnamentProps) {
+export function DividerOrnament({ color = '#7E8566' }: OrnamentProps) {
   return (
     <svg width="160" height="14" viewBox="0 0 160 14" fill="none" aria-hidden="true">
       <line x1="0" y1="7" x2="65" y2="7" stroke={color} strokeWidth="0.75" />
@@ -12,7 +12,7 @@ export function DividerOrnament({ color = '#A8B2A1' }: OrnamentProps) {
   )
 }
 
-export function TinyBotanical({ color = '#A8B2A1' }: OrnamentProps) {
+export function TinyBotanical({ color = '#7E8566' }: OrnamentProps) {
   return (
     <svg width="18" height="26" viewBox="0 0 18 26" fill="none" aria-hidden="true">
       <line x1="9" y1="26" x2="9" y2="9" stroke={color} strokeWidth="0.75" />
@@ -23,7 +23,7 @@ export function TinyBotanical({ color = '#A8B2A1' }: OrnamentProps) {
   )
 }
 
-export function SectionSeparator({ color = '#ECE5DC' }: OrnamentProps) {
+export function SectionSeparator({ color = '#F5F4F0' }: OrnamentProps) {
   return (
     <div className="flex items-center justify-center w-full gap-4 my-2" aria-hidden="true">
       <div className="flex-1 h-px" style={{ backgroundColor: color }} />

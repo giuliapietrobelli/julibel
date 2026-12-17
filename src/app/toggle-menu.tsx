@@ -19,7 +19,7 @@ export default function Toggle({ onClick, isMenuOpen }: { onClick: () => void; i
         */}
         <rect
           x="2" y="7" width="20" height="2" rx="1"
-          fill="#4A4644"
+          fill="#1D1D1B"
           style={{ transformBox: 'fill-box', transformOrigin: 'center' }}
           className={`transition-transform duration-300 ease-in-out ${
             isMenuOpen ? 'translate-y-[4px] rotate-45' : ''
@@ -27,7 +27,7 @@ export default function Toggle({ onClick, isMenuOpen }: { onClick: () => void; i
         />
         <rect
           x="2" y="15" width="20" height="2" rx="1"
-          fill="#4A4644"
+          fill="#1D1D1B"
           style={{ transformBox: 'fill-box', transformOrigin: 'center' }}
           className={`transition-transform duration-300 ease-in-out ${
             isMenuOpen ? '-translate-y-[4px] -rotate-45' : ''

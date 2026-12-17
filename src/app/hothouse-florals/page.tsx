@@ -29,10 +29,10 @@ export default async function HothouseFlorals() {
         image="https://img.spoonflower.com/c/22065730/p/f/m/MpkmiYDbO3MlckLl6eTIy9f8Zlz11KVNDQoEe8KhIhBG-_3ANMmq/Tropical_Painterly_Hothouse_Florals_Vibrant_Orange.jpg"
         noSave
       >
-        <Link href="https://www.spoonflower.com/collections/1496936-hothouse-florals-by-julibel_studio" target="_blank" className="px-8 py-3 border border-[#4A4644] text-[#4A4644] text-xs font-light tracking-wider hover:bg-[#4A4644] hover:text-white transition-colors duration-300">
+        <Link href="https://www.spoonflower.com/collections/1496936-hothouse-florals-by-julibel_studio" target="_blank" className="px-8 py-3 border border-[#1D1D1B] text-[#1D1D1B] text-xs font-light tracking-wider hover:bg-[#1D1D1B] hover:text-white transition-colors duration-300">
           Shop on Spoonflower
         </Link>
-        <Link href="/contact" className="px-8 py-3 bg-[#4A4644] text-white text-xs font-light tracking-wider border border-[#4A4644] hover:bg-[#3a3634] transition-colors duration-300">
+        <Link href="/contact" className="px-8 py-3 bg-[#1D1D1B] text-white text-xs font-light tracking-wider border border-[#1D1D1B] hover:bg-[#2F2F2F] transition-colors duration-300">
           Enquire about Licensing
         </Link>
       </ParallaxHero>
