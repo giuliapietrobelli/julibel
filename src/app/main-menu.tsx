@@ -49,6 +49,9 @@ export default function MainMenu({ onClose, mobile = false }: { onClose?: () => 
     ? 'flex flex-col items-center gap-8 text-3xl font-light tracking-wide'
     : 'flex items-center gap-8 text-[11.5px] font-light tracking-[0.15em] uppercase'
 
+  // Set to true to show the Shop (Spoonflower) link in the main menu again
+  const SHOW_SHOP_LINK = false
+
   const linkBase = 'transition-opacity duration-200 hover:opacity-50'
   const activeClass = 'underline underline-offset-8 decoration-1'
 
@@ -75,17 +78,19 @@ export default function MainMenu({ onClose, mobile = false }: { onClose?: () => 
           About
         </Link>
       </li>
-      <li>
-        <a
-          href="https://www.spoonflower.com/profiles/julibel_studio?sort=bestselling"
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={onClose}
-          className={linkBase}
-        >
-          Shop
-        </a>
-      </li>
+      {SHOW_SHOP_LINK && (
+        <li>
+          <a
+            href="https://www.spoonflower.com/profiles/julibel_studio?sort=bestselling"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={onClose}
+            className={linkBase}
+          >
+            Shop
+          </a>
+        </li>
+      )}
       <li>
         <Link href="/contact" onClick={onClose}
           className={`${linkBase} ${pathname === '/contact' ? activeClass : ''}`}>
