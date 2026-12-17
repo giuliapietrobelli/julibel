@@ -36,24 +36,41 @@ export default function Home() {
         </div>
 
         <div className="w-full px-8 md:px-16 pt-4 pb-11">
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-10 md:gap-x-8 md:gap-y-14">
             {galleryItems.map((item, index) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative block leading-[0] transition-all duration-700 ease-out ${index < visibleCount ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`}
+                aria-label={`${item.title} collection`}
+                // Empty handler lets iOS Safari apply :active styles on tap
+                onTouchStart={() => {}}
+                className={`group block transition-all duration-700 ease-out ${index < visibleCount ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`}
               >
-                <div className="flex items-center justify-center absolute inset-0 bg-ivory opacity-0 hover:opacity-90 transition-opacity duration-500 z-10">
-                  <span className="font-serif text-lg lg:text-2xl text-charcoal" style={{ letterSpacing: '0.02em' }}>{item.title}</span>
+                {/* Tap feedback lives on an inner wrapper so it isn't slowed by the entrance transition */}
+                <div className="transition-[transform,opacity] duration-150 ease-out active:scale-[0.98] active:opacity-80">
+                  <div className="overflow-hidden leading-[0]">
+                    {/* Hover effects only on devices that can hover, so taps never leave them stuck */}
+                    <Image
+                      src={item.src}
+                      alt={item.alt}
+                      width={1400}
+                      height={799}
+                      priority
+                      className="w-full transition-[transform,opacity] duration-700 ease-out [@media(hover:hover)]:group-hover:scale-[1.03] [@media(hover:hover)]:group-hover:opacity-90"
+                    />
+                  </div>
+
+                  {/* Caption: always-visible cue that the card is a link */}
+                  <div className="pt-3 md:pt-4">
+                    <span className="block font-serif text-base md:text-lg lg:text-xl leading-snug text-charcoal" style={{ letterSpacing: '0.02em' }}>
+                      {item.title}
+                    </span>
+                    <span className="mt-1.5 md:mt-2 block text-[10px] md:text-[11px] font-light uppercase tracking-[0.25em] text-warm-gray transition-colors duration-300 [@media(hover:hover)]:group-hover:text-charcoal">
+                      View collection{' '}
+                      <span aria-hidden="true" className="inline-block transition-transform duration-300 ease-out [@media(hover:hover)]:group-hover:translate-x-1">→</span>
+                    </span>
+                  </div>
                 </div>
-                <Image
-                  src={item.src}
-                  alt={item.alt}
-                  width={1400}
-                  height={799}
-                  priority
-                  className="w-full"
-                />
               </Link>
             ))}
           </div>
